@@ -1,3 +1,4 @@
+import random
 #funcion aunteticar 
 def autenticar(usuario, contraseña):
     # Aquí iría la lógica para autenticar al usuario
@@ -8,7 +9,9 @@ def autenticar(usuario, contraseña):
 #funcion tokemisar
 def tokenizar(usuario):
    if usuario == "admin":
-       return "token12345"
+       token_aleatorio = random.randint(1000, 9999)
+
+       return token_aleatorio
    else:       return None      
 #funcion alerta 
 def alerta(mensaje):
