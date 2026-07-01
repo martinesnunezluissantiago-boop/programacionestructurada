@@ -1,0 +1,12 @@
+{
+    "tema": "claro",
+    "idioma": "es",
+    "notificaciones": true,
+    "modo_oscuro": false,
+    "fuente_tamaño": 10,
+    "recordar_usuario": false,
+    "ultimo_usuario": "",
+    "autosave": true,
+    "intervalo_autosave": 300,
+    "ruta_respaldos": "./respaldos"
+}
